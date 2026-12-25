@@ -152,6 +152,8 @@ PRODUCT_PACKAGES += \
     libdapparamstorage \
     libstagefright_foundation-dolby \
     libswdap \
+    libhwdap \
+    libdapparamstor-hw \
     libswgamedap \
     libswvqe \
     vendor.dolby.hardware.dms@2.0-dolby \
